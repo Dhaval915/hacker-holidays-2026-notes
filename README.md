@@ -1,6 +1,6 @@
 # TryHackMe: Hacker Holidays 2026 — Learning Notes
 
-Personal learning notes, methodologies, screenshots, and cybersecurity concepts from the **TryHackMe Hacker Holidays 2026** event (*The Byte Lotus Hotel* — "a five-star resort with a zero-star security posture").
+Personal learning notes, methodologies, and cybersecurity concepts from the **TryHackMe Hacker Holidays 2026** event (*The Byte Lotus Hotel* — "a five-star resort with a zero-star security posture").
 
 ---
 
@@ -51,8 +51,17 @@ Reusable reference guides distilled from the event:
 ```text
 hacker-holidays-2026-notes/
 ├── README.md
-├── assets/
-│   └── screenshots/       # Room screenshots and visual evidence
 ├── methodologies/         # Topic-based reference cheatsheets
 └── notes/                 # Daily room notes (Day 00 – Day 14)
+```
+
+## Skill Domains Covered
+
+```mermaid
+flowchart LR
+    HH["Hacker Holidays 2026"] --> OSINT["OSINT & Metadata\n(Day 00, 06)"]
+    HH --> AI["AI / LLM Security\n(Day 01, 13)"]
+    HH --> WEB["Web & Boot2Root\n(Day 02, 05, 07, 10, 11)"]
+    HH --> CLOUD["Cloud IAM & Secrets\n(Day 03, 08, 09)"]
+    HH --> FOR["Forensics & Windows\n(Day 04, 12, 14)"]
 ```

@@ -17,6 +17,15 @@
 
 ---
 
+## WMI Subscription Architecture
+
+```mermaid
+flowchart LR
+    EF["__EventFilter\n(Trigger Condition)"] --> BIND["__FilterToConsumerBinding"]
+    CONS["CommandLineEventConsumer\n(Encoded .NET / Script)"] --> BIND
+    BIND --> EXEC["System Execution on Trigger"]
+```
+
 ## Analysis & Study Notes
 
 1. **Inspect WMI Subscriptions:**

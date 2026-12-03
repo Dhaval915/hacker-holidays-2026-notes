@@ -14,6 +14,15 @@
 
 ---
 
+## Attack Flow
+
+```mermaid
+flowchart LR
+    JS["Frontend app.js\n(IdentityPoolId + Table)"] --> ID["cognito-identity get-id"]
+    ID --> CREDS["get-credentials-for-identity\n(Temporary STS Keys)"]
+    CREDS --> DDB["aws dynamodb scan\n(Over-Permissive Guest Role)"]
+```
+
 ## Methodology & Workflow
 
 1. **Frontend Inspection:**

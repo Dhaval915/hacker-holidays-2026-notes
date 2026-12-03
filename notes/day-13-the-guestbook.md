@@ -14,6 +14,14 @@
 
 ---
 
+## Trust Boundary Failure
+
+```mermaid
+flowchart LR
+    INPUT["Untrusted Guestbook Entry\n(Indirect Prompt Injection)"] --> LLM["AI Agent"]
+    LLM -->|"Unchecked user_id / object_id"| API["Backend Tool / API\n(Missing BOLA Check)"]
+```
+
 ## Analysis & Study Notes
 
 1. **Map Agent Capabilities:**

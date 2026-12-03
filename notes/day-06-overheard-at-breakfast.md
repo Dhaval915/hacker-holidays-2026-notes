@@ -13,6 +13,16 @@
 
 ---
 
+## Pivot Flow
+
+```mermaid
+flowchart LR
+    IMG["conversation.png"] --> EMAIL["Email + 'G' Platform Clue"]
+    EMAIL --> HASH["Normalize + SHA-256 Hash"]
+    HASH --> GRAV["Gravatar JSON Profile"]
+    GRAV --> B64["Base64 Decode Bio/Metadata"]
+```
+
 ## Methodology & Workflow
 
 1. **Analyze the Conversation:**

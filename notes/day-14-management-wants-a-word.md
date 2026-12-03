@@ -18,8 +18,12 @@
 ## Analysis & Study Notes
 
 1. **Understanding the Protection Chain:**
-   ```text
-   LSA / User Context → DPAPI Master Key → Browser Local State Key (AES) → Stored Secrets → Container Passphrase
+   ```mermaid
+   flowchart LR
+       LSA["LSA / User Context"] --> DPAPI["DPAPI Master Key"]
+       DPAPI --> AES["Browser Local State\n(AES Key)"]
+       AES --> SECRETS["Saved Credentials"]
+       SECRETS --> VC["Encrypted Container\n(VeraCrypt)"]
    ```
 2. **Forensic & IR Perspective:**
    - During incident response, understanding how DPAPI and browser key storage interact helps defenders assess the **blast radius** of a compromised endpoint or leaked registry hive (`SAM` / `SYSTEM` / `SECURITY`).
